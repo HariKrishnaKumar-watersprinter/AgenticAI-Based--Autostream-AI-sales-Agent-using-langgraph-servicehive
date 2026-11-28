@@ -382,7 +382,7 @@ def build_graph() -> StateGraph:
     # Edges from classify → conditional routing
     graph.add_conditional_edges(
         "classify",
-        route_after_classify,
+        "route_after_classify",
         {
             "greet": "greet",
             "answer_product": "answer_product",
